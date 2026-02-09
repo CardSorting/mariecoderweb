@@ -10,7 +10,7 @@ import { MarieHeartbeat } from './components/MarieHeartbeat';
 
 function App() {
   return (
-    <Router>
+    <Router basename={import.meta.env.BASE_URL}>
       <div className="App">
         <Navbar />
         <Routes>
